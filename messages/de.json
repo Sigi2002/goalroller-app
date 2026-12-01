@@ -111,7 +111,7 @@
   },
   "dashboard": {
     "title": "Übersicht",
-    "goalrollerTitle": "GoalRoller",
+    "goalrollerTitle": "GoalRoller-App",
     "goalrollerBody": "Gib die Favoritenquote ein und würfle daraus deinen 1-X-2-Tipp.",
     "goalrollerCta": "GoalRoller öffnen",
     "welcome": "Willkommen zurück",
@@ -143,8 +143,8 @@
     "purchaseReseller": "Die Abbuchung erfolgt über Digistore24 — unter diesem Namen erscheint die Zahlung auf deinem Kontoauszug."
   },
   "goalroller": {
-    "title": "GoalRoller",
-    "intro": "Die 5 mathematischen 12-seitigen Würfel. Spielerisch tippen – für Fußball und Sport mit der Quoten-Systematik der Wettanbieter.",
+    "title": "GoalRoller-App",
+    "intro": "Die App mit den5 mathematischen 12-seitigen Würfel. Spielerisch tippen – für Fußball und Sport mit der Quoten-Systematik der Wettanbieter. (Hinweis: Die Abbuchung erfolgt durch Digistore24.com)",
     "favoriteExplanation": "Grundsatz: Eine gewürfelte 1 ist immer ein SIEG des FAVORITEN!",
     "subtitle": ".",
     "setupTitle": "Deinen Tipp vorbereiten: Hole dir die Favoriten-Siegquote für deine Entscheidung bei einem Spieleanbieter. ",
